@@ -124,6 +124,11 @@ bindsym {
     $mod+Control+Shift+Left move workspace to output left
     $mod+Control+Shift+Down move workspace to output down
     $mod+Control+Shift+Up move workspace to output up
+    # Move worskpace (vim)
+    $mod+Control+Shift+$right move workspace to output left
+    $mod+Control+Shift+$left move workspace to output right
+    $mod+Control+Shift+$down move workspace to output down
+    $mod+Control+Shift+$up move workspace to output up
 }
 
 #

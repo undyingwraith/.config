@@ -17,4 +17,5 @@ vim.api.nvim_create_autocmd("LspAttach", {
 vim.lsp.enable('go')
 vim.lsp.enable('lua')
 vim.lsp.enable('rust')
+vim.g.rust_recommended_style = '0' -- Disabe default styles for rust
 vim.lsp.enable('typescript')
